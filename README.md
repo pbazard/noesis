@@ -1,5 +1,7 @@
 # Noesis ASR
 
+Open [Lesson 03 — Energy, RMS and dBFS](experiments/03_energy.md) and run **Phase I • 03 Energy, RMS and dBFS** with F5.
+
 Open [Lesson 02 — Your voice waveform](experiments/02_waveform.md) and run **Phase I • 02 Your voice waveform** with F5.
 
 For the prerequisite, start with [Lesson 01 — From sound to integers](experiments/01_acquisition.md).
@@ -12,7 +14,7 @@ Use the terminal commands in the lesson to vary one parameter at a time.
 |---|---|---|
 | 01 | Acquisition | How does a microphone signal become integers? |
 | 02 | Waveforms | How do we read and plot real PCM samples? |
-| 03 | Energy | How do RMS and decibels describe loudness changes? |
+| 03 | Energy | How do RMS and decibels describe signal level changes? |
 | 04 | Frequency | How do sinusoids and complex numbers represent sound? |
 | 05 | DFT | How much of each frequency is present? |
 | 06 | FFT | How can we reuse calculations? |
@@ -23,9 +25,8 @@ Use the terminal commands in the lesson to vary one parameter at a time.
 | 11 | Log-Mel | What does the encoder receive? |
 | 12 | Voice activity | How can we locate speech? |
 
-Steps 01 and 02 are implemented. Steps 03–12 are planned.
-The experiments call our own code in `noesis_asr/audio`. Future lessons will populate
-`dsp` and `features`. The `neural` and `decoding` packages are reserved for later phases.
+Steps 01–03 are implemented. Steps 04–12 are planned.
+The experiments call our own code in `noesis_asr/audio` and `noesis_asr/dsp`. Future lessons will add spectral features. The `neural` and `decoding` packages are reserved for later phases.
 The independent Whisper baseline still performs its own preprocessing.
 
 ## Whisper baseline

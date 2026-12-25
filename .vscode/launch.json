@@ -2,6 +2,19 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "name": "Phase I • 03 Energy, RMS and dBFS",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "experiments.step03_energy",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--starts",
+        "5",
+        "21"
+      ]
+    },
+    {
       "name": "Phase I • 02 Your voice waveform",
       "type": "debugpy",
       "request": "launch",
