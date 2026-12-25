@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Phase I • 02 Your voice waveform",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "experiments.step02_waveform",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--start",
+        "21"
+      ]
+    },
+    {
+      "name": "Phase I • 01 Sampling and quantization",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "experiments.step01_acquisition",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--rate",
+        "8000",
+        "--bits",
+        "3"
+      ]
+    },
+    {
+      "name": "ASR • Score demo",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/asr.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "data/audio/demo.aiff",
+        "--language",
+        "en",
+        "--reference",
+        "data/references/demo.txt"
+      ]
+    },
+    {
+      "name": "ASR • Transcribe file",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/asr.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "${input:audio}"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "audio",
+      "type": "promptString",
+      "description": "Audio path relative to Noesis",
+      "default": "data/audio/demo.aiff"
+    }
+  ]
+}
